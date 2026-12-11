@@ -1,3 +1,2 @@
-### Mini Inference Engine:
 #
 
